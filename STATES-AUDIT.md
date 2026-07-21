@@ -93,3 +93,5 @@ Each screen will have a customized message tailored to whether it's a first-time
 | **Manage Orders** | "No Orders Found" | "You haven't received any customer orders yet. They will appear here once placed." | `Create Manual Order` |
 | **Inventory Hub** | "Your Catalog is Empty" | "Get started by adding your first product to the inventory database." | `Add Product` |
 | **Customer List** | "No Registered Customers" | "No customer profiles exist in your database yet. Add a new customer to get started." | `Add Customer` |
+
+// Created by Harshit Mohanta
